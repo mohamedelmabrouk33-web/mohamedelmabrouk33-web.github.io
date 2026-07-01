@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Car</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>🚗 RentLux</h2>
+    <a href="index.html">Home</a>
+</nav>
+
+<section class="booking">
+
+    <div class="box">
+
+        <h1>Book Your Car</h1>
+
+        <!-- SELECT CAR -->
+        <label>Choose Car</label>
+        <select id="car">
+            <option value="IBIZA">IBIZA - 150 DT</option>
+            <option value="KIA RIO">KIA RIO - 150 DT</option>
+            <option value="Golf 8 GTE">Golf 8 GTE - 250 DT</option>
+            <option value="Mercedes C180">Mercedes C180 - 500 DT</option>
+            <option value="CLIO 5">CLIO 5 - 150 DT</option>
+            <option value="KIA PICANTO">KIA PICANTO - 130 DT</option>
+            <option value="HYNDAI i20">HYNDAI i20 - 150 DT</option>
+            <option value="POLO 8">POLO 8- 150 DT</option>
+            <option value="SKODA">SKODA- 150 DT</option>
+            <option value="RANGE ROVER">RANGE ROVER - 500 DT</option>
+        </select>
+
+        <!-- DAYS -->
+        <label>Number of Days</label>
+        <input type="number" id="days" min="1" value="1">
+
+        <!-- INFO -->
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Phone</label>
+        <input type="text" id="phone">
+
+        <!-- PRICE -->
+        <h2>Total: <span id="total">0</span> DT</h2>
+
+        <button onclick="bookNow()">Confirm Booking</button>
+
+    </div>
+
+</section>
+<script src="controles.js"></script>
+</body>
+</html>

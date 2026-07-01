@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RentLux Pro</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">Loading...</div>
+
+<!-- NAV -->
+<nav class="glass">
+    <h2>🚗 RentLux Pro</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#cars">Cars</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>Drive Luxury. Feel Power.</h1>
+        <p>Best Car Rental Experience in Tunisia</p>
+        <button onclick="scrollToCars()">Explore Cars</button>
+    </div>
+</header>
+
+<!-- SEARCH -->
+<section class="search">
+    <input type="text" id="search" placeholder="Search car... 🔍">
+</section>
+
+<!-- CARS -->
+<section id="cars" class="cars reveal">
+
+    <div class="car-card">
+        <img src="ECDH8774.JPG" width="100" height="100" alt="">
+        <h3>IBIZA</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('IBIZA')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="SOMN4918.JPG" width="100" height="100" alt="">
+        <h3>KIA RIO</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('KIA RIO')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="MXEU4704.JPG" width="100" height="100" alt="">
+        <h3>Golf 8 GTE</h3>
+        <p>250 DT / day</p>
+        <button onclick="bookCar('Golf 8 GTE')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="UOJX9845.JPG" width="100" height="100" alt="">
+        <h3>Mercedes C180</h3>
+        <p>500 DT / day</p>
+        <button onclick="bookCar('Mercedes C180')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="PNNN9849.JPG" width="100" height="100" alt="">
+        <h3>CLIO 5</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('CLIO ')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="QOCP7638.JPG" width="100" height="100" alt="">
+        <h3>KIA PICANTO</h3>
+        <p>130 DT / day</p>
+        <button onclick="bookCar('KIA PICANTO')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="DKYK6318.JPG" width="100" height="100" alt="">
+        <h3>HYNDAI i20</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('HYNDAI i20')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="SYTM2947.JPG" width="100" height="100" alt="">
+        <h3>POLO 8</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('POLO 8')">Book Now</button>
+    </div>
+
+    <div class="car-card">
+        <img src="skoda.jpg" width="100" height="100" alt="">
+        <h3>SKODA</h3>
+        <p>150 DT / day</p>
+        <button onclick="bookCar('SKODA')">Book Now</button>
+    </div>
+    <div class="car-card">
+        <img src="range.jpg" width="100" height="100" alt="">
+        <h3>RANGE ROVER</h3>
+        <p>500 DT / day</p>
+        <button onclick="bookCar('RANGE ROVER')">Book Now</button>
+    </div>
+
+</section>
+
+<footer>
+    ©2026 RentLux Pro
+</footer>
+
+<script src="controles.js"></script>
+</body>
+</html>
